@@ -1,4 +1,9 @@
-## Hi there 👋
+### Merhaba, ben Hakan Karakuş
+
+Sistem ve altyapı mimarisi odağında; yüksek erişilebilirlik, sanallaştırma, iş sürekliliği ve çoklu üretici (multi-vendor) sistem entegrasyonu deneyimine sahip bir teknoloji profesyoneliyim. Profesyonel sistem uzmanlığımın yanında kişisel merak ve hobi olarak web/mobil araçlar, akıllı otomasyonlar ve yapay zeka projeleri geliştiriyorum.
+
+- **Kişisel Web Sitesi & Biyografi:** [hakankarakus.com](https://hakankarakus.com/)
+- **LinkedIn:** [linkedin.com/in/hkarakus](https://www.linkedin.com/in/hkarakus/)
 
 <!--
 **hknkarakus/hknkarakus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
